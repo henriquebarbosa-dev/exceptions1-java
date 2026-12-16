@@ -11,7 +11,7 @@ O sistema simula a criação e a atualização de datas de uma reserva (check-in
 - Blocos try-catch para captura e tratamento de erros sem quebrar a execução do programa
 - Delegação de responsabilidade de validação para a classe de entidade
 - Manipulação de datas com Java
-- 
+
 ## Status do projeto
 
 Concluído — Projeto de estudo finalizado para consolidação de fundamentos em Java e POO.
